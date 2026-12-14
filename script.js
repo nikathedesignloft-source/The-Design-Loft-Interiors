@@ -28,7 +28,7 @@ lb.addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:t
 lb.addEventListener("touchend",function(e){var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50&&D[pi].g.length>1){show(dx<0?gi+1:gi-1)}});
 })();
 ;
-(function(){var v=document.getElementById("hv");v.src="video/hero.mp4";if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.removeAttribute("autoplay");v.pause()}})();
+(function(){var v=document.getElementById("hv");v.src="video/hero.mp4?v=2";if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.removeAttribute("autoplay");v.pause()}})();
 ;
 (function(){var r=document.querySelector('.sv'),t=r.querySelector('.st');
 function step(){var c=t.querySelector('.sc');return c.offsetWidth+parseFloat(getComputedStyle(t).columnGap||0)}
@@ -97,8 +97,8 @@ f.addEventListener('submit',function(ev){
 })();
 ;
 (function(){var f=document.getElementById('enq');var s=f.querySelector('[type=submit],button');
-f.addEventListener('submit',function(ev){ev.preventDefault();var b='Name: '+f.n.value+'\nEmail: '+f.e.value+'\nProperty: '+f.t.value+'\n\n'+f.m.value;
- tdlSend('Consultation enquiry',{name:f.n.value,email:f.e.value,property:f.t.value,message:f.m.value},b,
+f.addEventListener('submit',function(ev){ev.preventDefault();var b='Name: '+f.n.value+'\nMobile: '+f.p.value+'\nEmail: '+f.e.value+'\nProperty: '+f.t.value+'\n\n'+f.m.value;
+ tdlSend('Consultation enquiry',{name:f.n.value,phone:f.p.value,email:f.e.value,property:f.t.value,message:f.m.value},b,
   function(){f.reset();var n=document.createElement('p');n.setAttribute('role','status');n.textContent='Thank you! We have received your message and will be in touch shortly.';f.appendChild(n)},
   function(){var n=document.createElement('p');n.setAttribute('role','status');n.textContent='We could not send your message. Please email admin@thedesignloft.ae.';f.appendChild(n)})})})();
 ;
